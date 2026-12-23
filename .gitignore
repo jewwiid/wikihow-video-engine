@@ -1,0 +1,20 @@
+# renders and heavy assets
+*.mp4
+*.part.mp4
+*.wav
+*.onnx
+*.bin
+*.tar.bz2
+*.zip
+# installs (upstream packs, node_modules, Chromium, voice models, extra libs)
+.vendor/
+node_modules/
+.venv/
+models/
+# reel working folders
+reels/
+work/
+**/seg/
+**/stills/
+qa_boxes.json
+__pycache__/

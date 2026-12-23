@@ -1,0 +1,439 @@
+{
+ "source": {
+  "url": "https://www.wikihow.com/Are-Sagittarius-Compatible-with-Scorpios",
+  "title": "Sagittarius and Scorpio Compatibility: Love, Sex, and More",
+  "expert": "Angel Eyedealism",
+  "expert_credential": "Astrologer & Performance Artist",
+  "updated": "2025-10-04",
+  "article_json": "article.json"
+ },
+ "format": "ranked_list",
+ "series_tag": "ZODIAC MATCH #1",
+ "cast": {
+  "A": {
+   "name": "Sagittarius",
+   "persona": "bold",
+   "build": "athletic",
+   "skin": "brown",
+   "hair": "highPony",
+   "hairCol": "ginger",
+   "outfit": "sport",
+   "cols": [
+    "#7b3fc4",
+    "#ff9a3c"
+   ],
+   "earrings": "hoop",
+   "earringCol": "#ffd23a",
+   "prop": "bow"
+  },
+  "B": {
+   "name": "Scorpio",
+   "persona": "cool",
+   "build": "athletic",
+   "skin": "light",
+   "hair": "fringe",
+   "hairCol": "black",
+   "beard": "stubble",
+   "outfit": "leather",
+   "cols": [
+    "#3d2b52",
+    "#3d2b52"
+   ],
+   "emblem": "scorpion"
+  }
+ },
+ "loop": null,
+ "slug": "sag_scorpio_v1",
+ "voice": {
+  "engine": "kokoro",
+  "id": "af_heart",
+  "speed": 1.08
+ },
+ "caption_swaps": {
+  "sixty-nine percent": "69%"
+ },
+ "hook": {
+  "tension_cue": "work",
+  "pattern": "contradiction + question"
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "type": "hook_stage",
+   "role": "hook",
+   "tr": "whip",
+   "say": "Fire and water shouldn't work. So why do Sagittarius and Scorpio keep falling for each other?",
+   "title": [
+    [
+     "FIRE + WATER"
+    ],
+    [
+     "SHOULDN'T WORK",
+     "yellow"
+    ]
+   ],
+   "title2": [
+    [
+     "SO WHY DO THEY"
+    ],
+    [
+     "KEEP FALLING?",
+     "yellow"
+    ]
+   ],
+   "iconA": "flame",
+   "iconB": "drop",
+   "curtain": "#5b2a6e",
+   "cues": {
+    "icon_a": "@0",
+    "icon_b": "water",
+    "a_wave": "Sagittarius",
+    "b_brow": "Scorpio",
+    "title2": "So",
+    "heart": "falling"
+   },
+   "source": [
+    "s1.1"
+   ]
+  },
+  {
+   "id": "opposites",
+   "type": "split",
+   "role": "context",
+   "say": "Scorpio is water, Sag is fire, a rare pair. Yet both value honesty and loyalty.",
+   "title": [
+    "OPPOSITES"
+   ],
+   "title2": [
+    [
+     "ATTRACT",
+     "yellow"
+    ]
+   ],
+   "labelA": "FIRE",
+   "labelB": "WATER",
+   "stamp": "RARE PAIR",
+   "chips": [
+    {
+     "text": "HONESTY",
+     "at": "honesty",
+     "y": 555
+    },
+    {
+     "text": "LOYALTY",
+     "at": "loyalty",
+     "y": 625
+    }
+   ],
+   "cues": {
+    "label_b": "water",
+    "label_a": "fire",
+    "stamp": "a",
+    "step": "Yet",
+    "honesty": "honesty",
+    "loyalty": "loyalty"
+   },
+   "source": [
+    "s1.1"
+   ]
+  },
+  {
+   "id": "chemistry",
+   "type": "score",
+   "role": "item",
+   "tr": "whip",
+   "say": "Chemistry. Sag is spontaneous. Scorpio is intense and sticks to what it knows. It works with compromise.",
+   "score": 7,
+   "title": "Chemistry",
+   "sub": "Spontaneous meets intense",
+   "set": "campfire",
+   "opinion": true,
+   "chips": [
+    {
+     "text": "SAG: SPONTANEOUS",
+     "at": "spontaneous",
+     "until": "It-0.15",
+     "bg": "#efe2ff"
+    },
+    {
+     "text": "SCORPIO: INTENSE",
+     "at": "intense",
+     "until": "It-0.15",
+     "row": 1,
+     "bg": "#ffd9e2"
+    },
+    {
+     "text": "WORKS WITH COMPROMISE",
+     "at": "It",
+     "icon": "heart"
+    }
+   ],
+   "gags": [
+    {
+     "type": "jump",
+     "at": "Sag",
+     "until": "Scorpio"
+    },
+    {
+     "type": "b_skeptical",
+     "at": "Scorpio",
+     "until": "It"
+    },
+    {
+     "type": "step_together",
+     "at": "It"
+    },
+    {
+     "type": "float_heart",
+     "at": "compromise"
+    }
+   ],
+   "cues": {
+    "Sag": "Sag",
+    "spontaneous": "spontaneous",
+    "Scorpio": "Scorpio",
+    "intense": "intense",
+    "It-0.15": "It#2-0.15",
+    "It": "It#2",
+    "compromise": "compromise"
+   },
+   "source": [
+    "s2.1"
+   ]
+  },
+  {
+   "id": "emotions",
+   "type": "score",
+   "role": "item",
+   "say": "Emotions. Scorpio falls hard and fast. Sag lags behind and needs zero pressure.",
+   "score": 5,
+   "title": "Emotions",
+   "sub": "Scorpio falls first",
+   "set": "night_city",
+   "layout": "swap",
+   "opinion": true,
+   "chips": [
+    {
+     "text": "SAG NEEDS TIME",
+     "at": "lags",
+     "until": "zero",
+     "bg": "#efe2ff"
+    },
+    {
+     "text": "ZERO PRESSURE",
+     "at": "zero",
+     "icon": "check"
+    }
+   ],
+   "gags": [
+    {
+     "type": "fall_heart",
+     "at": "falls"
+    },
+    {
+     "type": "walk_in",
+     "at": "Sag-0.2",
+     "warm": "needs+0.16"
+    }
+   ],
+   "cues": {
+    "falls": "falls",
+    "Sag-0.2": "Sag-0.2",
+    "needs+0.16": "needs+0.16",
+    "lags": "lags",
+    "zero": "zero"
+   },
+   "source": [
+    "s3.1"
+   ]
+  },
+  {
+   "id": "brains",
+   "type": "score",
+   "role": "item",
+   "tr": "whip",
+   "say": "Brains. Sag is ruled by Jupiter, Scorpio is intuitive. Endless deep talks, sometimes better friends than lovers.",
+   "score": 9,
+   "title": "Brains",
+   "sub": "Jupiter meets intuition",
+   "set": "jupiter",
+   "opinion": true,
+   "chips": [
+    {
+     "text": "JUPITER = EXPLORATION",
+     "at": "Jupiter",
+     "until": "deep",
+     "bg": "#ffe7c9"
+    },
+    {
+     "text": "SOMETIMES BETTER AS FRIENDS",
+     "at": "sometimes",
+     "icon": "star"
+    }
+   ],
+   "gags": [
+    {
+     "type": "point_up",
+     "at": "Jupiter",
+     "until": "deep"
+    },
+    {
+     "type": "crystal_ball",
+     "at": "intuitive",
+     "until": "better"
+    },
+    {
+     "type": "bubbles",
+     "at": "Endless",
+     "until": "sometimes",
+     "texts": [
+      "the universe?",
+      "go deeper."
+     ]
+    },
+    {
+     "type": "high_five",
+     "at": "better"
+    }
+   ],
+   "cues": {
+    "Jupiter": "Jupiter",
+    "intuitive": "intuitive",
+    "Endless": "Endless",
+    "deep": "deep",
+    "sometimes": "sometimes",
+    "better": "better"
+   },
+   "source": [
+    "s4.1"
+   ]
+  },
+  {
+   "id": "talking",
+   "type": "score",
+   "role": "item",
+   "say": "Talking. Sag wears its heart on its sleeve. Scorpio stays reserved and quiet.",
+   "score": 6,
+   "title": "Talking",
+   "sub": "Open book vs. closed book",
+   "set": "cafe",
+   "opinion": true,
+   "gags": [
+    {
+     "type": "talk",
+     "at": "wears",
+     "until": "Scorpio"
+    },
+    {
+     "type": "heart_sleeve",
+     "at": "heart"
+    },
+    {
+     "type": "quiet",
+     "at": "reserved"
+    }
+   ],
+   "cues": {
+    "wears": "wears",
+    "heart": "heart",
+    "Scorpio": "Scorpio",
+    "reserved": "reserved"
+   },
+   "source": [
+    "s5.1"
+   ]
+  },
+  {
+   "id": "dealbreaker",
+   "type": "deal_breaker",
+   "role": "deal_breaker",
+   "tr": "whip",
+   "say": "The deal breaker? Control. Sag hates being tied down, and runs when someone gets controlling. Scorpio's jealousy doesn't help.",
+   "main": "CONTROL",
+   "chips": [
+    {
+     "text": "SAG RUNS",
+     "at": "runs",
+     "until": "jealousy-0.1",
+     "bg": "#efe2ff"
+    },
+    {
+     "text": "JEALOUSY",
+     "at": "jealousy+0.6",
+     "bg": "#b8f0a8",
+     "icon": "x"
+    }
+   ],
+   "cues": {
+    "main": "Control",
+    "tug": "tied",
+    "run": "runs",
+    "jealous": "jealousy",
+    "jealousy-0.1": "jealousy-0.1",
+    "jealousy+0.6": "jealousy+0.6"
+   },
+   "source": [
+    "qa1",
+    "s6.1",
+    "s6.1.b1"
+   ]
+  },
+  {
+   "id": "poll",
+   "type": "poll",
+   "role": "stat",
+   "say": "In a wikiHow poll, sixty-nine percent of Scorpio readers said loyalty matters most.",
+   "label": "wikiHow READER POLL",
+   "value": 69,
+   "suffix": "%",
+   "sub": "of 855 Scorpio readers",
+   "answer": "LOYALTY MATTERS MOST",
+   "emblem": "scorpion",
+   "footnote": "Source: wikiHow, with astrologer Angel Eyedealism",
+   "cues": {
+    "number": "sixty-nine",
+    "sub": "Scorpio",
+    "answer": "loyalty"
+   },
+   "source": [
+    "s6.1.b2"
+   ]
+  },
+  {
+   "id": "verdict",
+   "type": "verdict",
+   "role": "payoff",
+   "say": "Verdict? Seven out of ten, if they give each other room.",
+   "score": 7,
+   "chip": "IF THEY GIVE EACH OTHER ROOM",
+   "footnote": "Scores are our read of wikiHow's take",
+   "opinion": true,
+   "cues": {
+    "score": "Seven",
+    "chip": "if"
+   },
+   "source": [
+    "s3.1.b1",
+    "s6.2"
+   ]
+  },
+  {
+   "id": "cta",
+   "type": "cta",
+   "role": "cta",
+   "say": "Tag your Sag or Scorpio.",
+   "title": [
+    [
+     "TAG YOUR SAG"
+    ],
+    [
+     "OR SCORPIO",
+     "yellow"
+    ]
+   ],
+   "iconA": "flame",
+   "iconB": "drop",
+   "cues": {}
+  }
+ ]
+}

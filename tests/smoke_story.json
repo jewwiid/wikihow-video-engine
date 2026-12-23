@@ -1,0 +1,134 @@
+{
+ "slug": "smoke",
+ "format": "steps",
+ "series_tag": "SMOKE TEST",
+ "cast": {
+  "A": {
+   "name": "Sagittarius",
+   "persona": "bold",
+   "build": "athletic",
+   "skin": "brown",
+   "hair": "highPony",
+   "hairCol": "ginger",
+   "outfit": "sport",
+   "cols": [
+    "#7b3fc4",
+    "#ff9a3c"
+   ],
+   "earrings": "hoop",
+   "earringCol": "#ffd23a",
+   "prop": "bow"
+  },
+  "B": {
+   "name": "Scorpio",
+   "persona": "cool",
+   "build": "athletic",
+   "skin": "light",
+   "hair": "fringe",
+   "hairCol": "black",
+   "beard": "stubble",
+   "outfit": "leather",
+   "cols": [
+    "#3d2b52",
+    "#3d2b52"
+   ],
+   "emblem": "scorpion"
+  }
+ },
+ "caption_swaps": {},
+ "hook": {
+  "tension_cue": "wrong"
+ },
+ "loop": null,
+ "beats": [
+  {
+   "id": "step1",
+   "type": "step",
+   "role": "step",
+   "say": "Step one. Crack the eggs into a big bowl and whisk them well.",
+   "n": 1,
+   "title": "Crack the eggs",
+   "sub": "Big bowl, whisk well",
+   "set": "cafe",
+   "chips": [
+    {
+     "text": "BIG BOWL",
+     "at": "bowl"
+    },
+    {
+     "text": "WHISK WELL",
+     "at": "whisk",
+     "row": 1,
+     "icon": "check"
+    }
+   ],
+   "gags": [
+    {
+     "type": "talk",
+     "at": "Crack",
+     "until": "whisk"
+    },
+    {
+     "type": "cheer",
+     "at": "well"
+    }
+   ],
+   "cues": {
+    "bowl": "bowl",
+    "whisk": "whisk",
+    "Crack": "Crack",
+    "well": "well"
+   }
+  },
+  {
+   "id": "myth",
+   "type": "myth_fact",
+   "role": "myth",
+   "say": "Myth: you should flip pancakes many times. Fact: flip once, when bubbles pop.",
+   "myth": "You should flip pancakes many times",
+   "fact": "Flip once, when the bubbles pop",
+   "cues": {
+    "myth": "Myth",
+    "fact": "Fact"
+   }
+  },
+  {
+   "id": "meter",
+   "type": "meter",
+   "role": "payoff",
+   "say": "Overall, a seven out of ten for a lazy Sunday.",
+   "score": 7,
+   "title": [
+    "THE SCORE"
+   ],
+   "chips": [
+    {
+     "text": "LAZY SUNDAY",
+     "at": "Sunday",
+     "icon": "heart"
+    }
+   ],
+   "cues": {
+    "score": "seven",
+    "Sunday": "Sunday"
+   },
+   "opinion": true
+  },
+  {
+   "id": "cta",
+   "type": "cta",
+   "role": "cta",
+   "say": "Save this for the weekend.",
+   "title": [
+    [
+     "SAVE THIS"
+    ],
+    [
+     "FOR SUNDAY",
+     "yellow"
+    ]
+   ],
+   "cues": {}
+  }
+ ]
+}
